@@ -4,7 +4,11 @@ date = 2024-08-22T21:35:25-08:00
 draft = false
 +++
 
-## Standard clutch options
+## Standard clutch options and kits
+
+[Rekluse Standard Clutch Kit](https://www.rekluse.com/product/manual-clutches/torq-drive-clutch-pack/torqdrive-clutch-pack-kove-450/)
+[Rekluse Auto Cutch Kit](https://www.rekluse.com/product-category/auto-clutches/yr-2025/mk-kove/ml-kove-450/)
+
 
 ## Hydraulic clutch options
 
