@@ -15,5 +15,6 @@ Navigation Tower Options:
 - Other options:
   - [4k Parti Speciali](https://4kpartispeciali.com/en/products/KIT-RALLY-CNC-KOVE-450-RALLY-p679616191)
   - [Moto Boxer](https://www.motoboxer.eu/produit/navigation-tower-for-kove-450/)
+  - [Kove TRC Tower with Extended Front Fairing](https://kove-racing.com/produit/tour-tete-de-fourche-rallye-rallongee-4-cm/)
 
-- Budget options via Aliexpress
+- Budget options via Aliexpress (not recommended but available)
