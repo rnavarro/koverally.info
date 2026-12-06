@@ -8,7 +8,7 @@ draft = false
 
 ### Capacity
 
-Real world fuel capacity, filled at a pump when bone dry was 7.2 US Gal.
+Real world fuel capacity, filled at a pump when bone dry was 7.2 US Gal or 27.225 Litre or 5.9953 UK Gal.
 
 ### Rear fuel tank cutoff
 
@@ -24,6 +24,7 @@ Parts
 - [Motion Pro Shutoff Valve](https://www.amazon.com/Motion-Pro-12-0036-Inline-Valve/dp/B000WJA33I)
 - [Stainless Hose Clamps](https://www.amazon.com/STEELSOFT-Pressure-Adjustable-Stainless-Injection/dp/B0C4V65HNS)
 - [Check Valve](https://www.amazon.com/EVIL-ENERGY-Return-Petrol-Aluminium/dp/B08JJ128LN)
+- [BRP Billet Fuel Caps](https://shopbrp.com/dirt-bike-parts-shop/fuel/kove-billet-aluminum-gas-cap/)
 
 ![Check valve](/img/450R_fuel_check_valve.jpg)
 ![Fuel shut off](/img/450R_fuel_shut_off.jpg)
