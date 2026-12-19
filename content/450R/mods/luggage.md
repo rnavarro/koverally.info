@@ -6,7 +6,6 @@ draft = false
 
 ## Rear Racks
 
-- [Kove USA](https://www.kovemotousa.com/store/p/450-rally-accessory-light-mount-bar-ymlnz-hlw5k)
 - [Uncle Wang](https://unclewang.net/products/kove-450rally-rear-shelf)
 
 ## Rack Combos

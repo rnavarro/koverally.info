@@ -7,10 +7,14 @@ draft: false
 
 ## Exhaust Systems
 
-### **Titanium Rally Exhaust & ECU**
-- **Description**: Enhances performance and reduces weight.
-- **Source**: [Kove Moto USA](https://usa-motortoys-llc.shoplightspeed.com/), [Uncle Wang](https://unclewang.net/products/kove-800x-titanium-alloy-exhaust-ecu-aftermarket)
+### Titanium Rally Exhaust & ECU
 
-### **LeoVince LV ONE EVO Slip-On**
-- **Description**: Stainless steel sleeve with a carbon end cap, reducing weight by approximately 4.92 lbs compared to the stock exhaust.
-- **Source**: [LeoVince](https://www.leovince.com/en-us/product/1811-4697-lv-one-evo-kove-800x-pro-adv-2024?utm_source=chatgpt.com)
+Enhances performance and reduces weight.
+
+Source: [Kove Moto USA](https://www.kovemotousa.com/store), [Uncle Wang](https://unclewang.net/products/kove-800x-titanium-alloy-exhaust-ecu-aftermarket)
+
+### LeoVince LV ONE EVO Slip-On
+
+Stainless steel sleeve with a carbon end cap, reducing weight by approximately 4.92 lbs compared to the stock exhaust.
+
+Source: [LeoVince](https://www.leovince.com/en-us/product/1811-4697-lv-one-evo-kove-800x-pro-adv-rally-2024-2026)

@@ -6,3 +6,5 @@ draft: false
 ---
 
 ## Seat Upgrades
+
+Seat upgrades for the 800X are coming soon.

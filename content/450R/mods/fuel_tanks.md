@@ -2,6 +2,7 @@
 title = 'Fuel Tanks'
 date = 2024-08-22T21:52:27-06:00
 draft = false
+aliases = ['/450r/mods/fuel_caps/']
 +++
 
 ## Fuel Tanks
@@ -18,7 +19,7 @@ Real world fuel capacity, filled at a pump when bone dry:
 
 - [BRP Billet Aluminum Gas Cap](https://shopbrp.com/dirt-bike-parts-shop/fuel/kove-billet-aluminum-gas-cap/)
 
-#### Stock fuel cap pressure relief
+#### Stock Fuel Cap Pressure Relief
 
 The stock fuel caps have a design flaw. When the pressure builds up, it pushes the rubber, and it can cause the holes in the rubber to collapse.
 
@@ -33,7 +34,7 @@ Thanks to [Joe Henner](https://www.facebook.com/groups/1137977753521359/user/100
 
 They have now fixed this in the later models. There is now a hole in the center of the rubber as standard.
 
-### Rear fuel tank cutoff
+### Rear Fuel Tank Cutoff
 
 The fuel hose size on these bikes is of an odd size, about 7.5 mm. The quick disconnect and fuel back flow connectors are of slightly different diameters.
 

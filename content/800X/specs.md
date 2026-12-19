@@ -46,4 +46,4 @@ draft: false
 | **Ground Clearance**  | 10.8”                              | 11.5”                             |
 | **Curb Weight**       | 407.9 lbs                          | 397 lbs (wet) / 364 lbs (dry)     |
 
-*Specifications sourced from [Kove USA](https://www.kovemotousa.com/800x-pro-2025) and [Cycle News](https://www.cyclenews.com/2024/12/article/2025-kove-800x-rally-review/).*
+*Specifications sourced from [Kove USA](https://www.kovemotousa.com/800x-pro-2026) and [Cycle News](https://www.cyclenews.com/2024/12/article/2025-kove-800x-rally-review/).*
