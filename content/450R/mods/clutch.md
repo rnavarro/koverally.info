@@ -4,19 +4,19 @@ date = 2024-08-22T21:35:25-08:00
 draft = false
 +++
 
-## Standard clutch options and kits
+## Standard Clutch Options and Kits
 
 - [Rekluse TorqDrive Clutch Pack](https://www.rekluse.com/product/manual-clutches/torq-drive-clutch-pack/torqdrive-clutch-pack-kove-450/)
 - [Rekluse RadiusX Auto Clutch](https://www.rekluse.com/product/auto-clutches/radiusx/radiusx-clutches/radiusx-kove-450/)
 - [Rekluse RadiusX 4.0 Auto Clutch](https://www.rekluse.com/product/auto-clutches/radiusx/radiusx-clutches/radiusx-4-0-kove-450/)
 
 
-## Hydraulic clutch options
+## Hydraulic Clutch Options
 
 ### Magura
-The Magura Hymec Hydrolic clutch is a direct drop in hydrolic upgrade for the Kove 450. You may need to add a few 8mm ID washers to space it out a litte, but otherwise the fit is good.
+The Magura Hymec hydraulic clutch is a direct drop in hydraulic upgrade for the Kove 450. You may need to add a few 8mm ID washers to space it out a little, but otherwise the fit is good.
 
-- [Hydrolic Clutch Upgrade PN: 2100030](https://www.magurausa-shop.com/product.htm?pid=117207&cat=12479) - Without Clutch Switch
+- [Hydraulic Clutch Upgrade PN: 2100030](https://www.magurausa-shop.com/product.htm?pid=117207&cat=12479) - Without Clutch Switch
 - [Mirror Mount (Optional) PN: 2700177](https://www.magurausa-shop.com/product.htm?pid=117379&cat=22593)
 - [Clutch Safety Switch (Optional) PN: 0723187](https://www.magurausa-shop.com/product.htm?pid=116516&cat=22593)
 

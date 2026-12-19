@@ -17,7 +17,7 @@ draft = false
 
 ## Flywheel
 
-You can purchase the [Advanced Flywheel Key](https://www.kovemotousa.com/store/p/advanced-flywheel-key-450-rally) directly from Kove Moto USA.
+You can purchase the Advanced Flywheel Key directly from Kove Moto USA (when in stock).
 
 {{< youtube R9ZM__99WQo >}}
 
