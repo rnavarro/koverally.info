@@ -8,7 +8,15 @@ draft = false
 
 ### Capacity
 
-Real world fuel capacity, filled at a pump when bone dry was 7.2 US Gal.
+Real world fuel capacity, filled at a pump when bone dry:
+
+- 7.2 US Gal
+- 27.25 L
+- 5.9953 UK Gal
+
+### Fuel Caps
+
+- [BRP Billet Aluminum Gas Cap](https://shopbrp.com/dirt-bike-parts-shop/fuel/kove-billet-aluminum-gas-cap/)
 
 ### Rear fuel tank cutoff
 
