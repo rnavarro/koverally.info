@@ -6,8 +6,9 @@ draft = false
 
 ## Standard clutch options and kits
 
-[Rekluse Standard Clutch Kit](https://www.rekluse.com/product/manual-clutches/torq-drive-clutch-pack/torqdrive-clutch-pack-kove-450/)
-[Rekluse Auto Cutch Kit](https://www.rekluse.com/product-category/auto-clutches/yr-2025/mk-kove/ml-kove-450/)
+- [Rekluse TorqDrive Clutch Pack](https://www.rekluse.com/product/manual-clutches/torq-drive-clutch-pack/torqdrive-clutch-pack-kove-450/)
+- [Rekluse RadiusX Auto Clutch](https://www.rekluse.com/product/auto-clutches/radiusx/radiusx-clutches/radiusx-kove-450/)
+- [Rekluse RadiusX 4.0 Auto Clutch](https://www.rekluse.com/product/auto-clutches/radiusx/radiusx-clutches/radiusx-4-0-kove-450/)
 
 
 ## Hydraulic clutch options
