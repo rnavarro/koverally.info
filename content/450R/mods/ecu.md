@@ -13,6 +13,7 @@ The "Pro" model or "race" ECU is available directly from KoveUSA or Uncle Wang.
 - Coober - [US](https://cooberecu.com/products/coober-ecu-for-kove-450-rally-2024) / [EU](https://www.coober.eu/product/kove-450-rally-ecu/)
 - [GAP Workshop ECU](https://www.facebook.com/groups/kove450/posts/2128514974690420/)
 - [HP Corse pre-mapped ECU](https://www.hpcorse.com/en/original-kove-450-rally-2025-2026-tuned-ecu-with-pre-loaded-rally-map) - Euro5+ with pre-loaded rally map
+- [TRC Enduro / Rally / Factory / USA ECU](https://kove-racing.com/produit/ecu-factory-racing-attention-piece-non-homologue-euro-5-utilisation-sur-voie-public-interdite/) - Kove Moto France racing ECUs (Enduro V3, Rally V3, Factory 1.1, USA); requires racing airbox and decat exhaust, not street legal
 
 ## ECU Reprogramming / Flashes
 
