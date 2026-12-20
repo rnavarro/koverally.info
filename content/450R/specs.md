@@ -41,11 +41,11 @@ All first generation variants share these specs.
 
 ### Differences
 
-|                  | 450 Rally - High       | 450 Rally - Low        | 450 Rally Pro         |
+|                  | 450 Rally - High       | 450 Rally - Low        | 450 Rally Pro High/Low|
 | ---------------- | ---------------------- | ---------------------- | --------------------- |
 | Max Power        | 51 hp @ 9500 rpm       | 51 hp @ 9500 rpm       | 54.4 hp @ 9500 rpm    |
 | Max Torque       | 29.5 ft-lbs @ 7000 rpm | 29.5 ft-lbs @ 7000 rpm | 31 ft-lbs @ 7000 rpm  |
 | Brakes           | Selectable ABS         | Selectable ABS         | NO ABS                |
-| Seat Height      | 37.8 Inches            | 36 Inches              | 37.8 Inches           |
-| Ground Clearance | 12.2"                  | 10.6"                  | 12.2"                 |
+| Seat Height      | 37.8 Inches            | 36 Inches              | High 37.8" Low 36"    |
+| Ground Clearance | 12.2"                  | 10.6"                  | High 12.2"  Low 10.6" |
 | Dimensions       | 86” x 31” x 55”        | 86” x 31” x 55”        | 85.4” x 31.9” x 58.7” |
