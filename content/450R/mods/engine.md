@@ -9,6 +9,9 @@ draft = false
 - [Kove 450 Rally Kick Start Lever](https://oemdirtbikeparts.com/product/dirt-bike-kick-start-lever-genuine-oem-foot-starter-stock-assembly/kove%2Bmoto-450%2Brally/) - OEM-style kickstart lever
 - [BLS Capacitor Kit](https://tokyooffroad.com/product/blscapacitor/) - allows kick-starting with a dead battery; generic KTM/Husqvarna/GasGas kit, check fitment
 
+## Gearing
+- [Fantic Caballero 500 is the same engine (Zongshen 450s) with wider gear ratio, will fit in the Kove 450 Rally engine so that the gears give more top end power](https://www.systembike.it/product/cambio-fantic-caballero-500-2018-2021-gear-box-2/)
+
 ## Electrical
 
 - [MOSFET Universal Regulator](https://kove-racing.com/produit/regulateur-universel-technologie-mosfet-145-v-50-a/) - 14.5 V / 50 A
