@@ -29,6 +29,7 @@ Below are some commonly needed maintenance torque specs for the Kove 450 Rally
   |Item|                                  |  NM   |  TQ|
   | Front sprocket	                      |  88	  |  65|
   | Front wheel axle nut	                |  88	  |  65|
+  | Front wheel axle pinch bolts	        |  22	  |  16|
   | Front wheel brake caliper bolts	      |  32	  |  21|
   | Rear wheel axle nut	                  |  128	|  94|
   | Muffler connection bolts	            |  22	  |  16|
