@@ -117,6 +117,46 @@ Tubeless wheels are available from [Bart Factory Italy](https://www.bartfactory.
 
 Adjust tire pressure according to actual usage.
 
+## Wheel Bushing Spacers
+
+The Kove 450 Rally Wheel Bushing Spacers are known to wear quickly and are considered a wear (maintenance) item. Aftermarket companies have begun manufacturing stainless steel spacers to negate the wear, and should last the lifetime of the motorcycle.
+
+These spacers are made in Poland by [3D Moto](https://www.3dmoto.pl/)
+ - [Front Wheel Bushing Spacer set of two](https://www.3dmoto.pl/product/stainless-steel-spacer-bush-front-wheel-set-kove-450-rally)
+ - [Rear Wheel Bushing Spacer set of two](https://www.3dmoto.pl/product/stainless-steel-spacer-bush-rear-wheel-for-kove-450-rally)
+
+## Bearings and Brake Pads
+
+Bearings and brakes are a common wear item and should be checked periodically, ideally during each oil change, inspect the bearings for smoothness, both brakes and bearings for corrosion and wear.
+
+ - Bearing Part Numbers:
+
+  - Swingarm Needle Bearing
+   - HMK2230
+
+  - Rear Hub Bearing (x2)
+   - 6205RS
+
+  - Front Hub Bearing (x2)
+   - 61904RS
+
+  - Sprocket Carrier Bearing x2
+   - 6006RS
+
+  - Upper Headstock Bearing
+   - 32005
+
+  - Lower Headstock Bearing
+   - 32006
+
+ - Brake Pad Part Numbers
+  
+  - Front Brake Pads
+   - EDC FA185R
+
+  - Rear Brake Pads
+   - EDC FA346R
+    
 ## Chain Maintenance
 
 The chain needs frequent attention, especially if riding in adverse conditions.
