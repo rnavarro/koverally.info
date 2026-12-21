@@ -44,14 +44,18 @@ Removed a few inches of hose from the bottom quick disconnect to make the spacer
 
 It might be a good idea to also install a one way check valve to prevent fuel from the main tanks from migrating to the rear.
 
-Parts
+#### Parts
+
 - [Motion Pro Shutoff Valve](https://www.amazon.com/Motion-Pro-12-0036-Inline-Valve/dp/B000WJA33I)
 - [Stainless Hose Clamps](https://www.amazon.com/STEELSOFT-Pressure-Adjustable-Stainless-Injection/dp/B0C4V65HNS)
 - [Check Valve](https://www.amazon.com/EVIL-ENERGY-Return-Petrol-Aluminium/dp/B08JJ128LN)
 
- - More durable quick-disconnect and connector available from Taco Moto
-  - [Quick-disconnect](https://tacomoto.co/products/cpc-all-metal-fuel-line-quick-disconnect-coupling)
-  - [Quick-disconnect in-line filter for the above](https://tacomoto.co/products/golan-in-line-fuel-filter?_pos=1&_sid=4c2ec5f89&_ss=r)
+#### Taco Moto Quick-Disconnect
+
+More durable quick-disconnect and connector parts available from Taco Moto:
+
+- [All Metal Fuel Line Quick Disconnect Coupling](https://tacomoto.co/products/cpc-all-metal-fuel-line-quick-disconnect-coupling) - chromed brass CPC fitting, Viton O-rings, rated to 250 psi
+- [Golan Quick Disconnect Fuel Filter](https://tacomoto.co/products/golan-in-line-fuel-filter) - billet aluminum, serviceable 10-micron stainless element
 
 ![Check valve](/img/450R_fuel_check_valve.jpg)
 ![Fuel shut off](/img/450R_fuel_shut_off.jpg)
