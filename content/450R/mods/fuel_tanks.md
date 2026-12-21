@@ -49,6 +49,10 @@ Parts
 - [Stainless Hose Clamps](https://www.amazon.com/STEELSOFT-Pressure-Adjustable-Stainless-Injection/dp/B0C4V65HNS)
 - [Check Valve](https://www.amazon.com/EVIL-ENERGY-Return-Petrol-Aluminium/dp/B08JJ128LN)
 
+ - More durable quick-disconnect and connector available from Taco Moto
+  - [Quick-disconnect](https://tacomoto.co/products/cpc-all-metal-fuel-line-quick-disconnect-coupling)
+  - [Quick-disconnect in-line filter for the above](https://tacomoto.co/products/golan-in-line-fuel-filter?_pos=1&_sid=4c2ec5f89&_ss=r)
+
 ![Check valve](/img/450R_fuel_check_valve.jpg)
 ![Fuel shut off](/img/450R_fuel_shut_off.jpg)
 ![Quick connect](/img/450R_quick_connect.jpg)
