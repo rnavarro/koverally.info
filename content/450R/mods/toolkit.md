@@ -25,5 +25,3 @@ John Bell's kit, from the [KOVE 450 RALLY - Europe Fan Club](https://www.faceboo
 - Still to add: a chain splitter and spare links
 
 ![Packed home-built toolkit](/img/450R_toolkit_homebuilt.png)
-
-- KTM Spoke Wrench will work in a pinch on factory rims. 6.8mm rear is a tight fit, 6.5mm front is a loose fit.
