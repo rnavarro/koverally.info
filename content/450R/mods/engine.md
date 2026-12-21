@@ -10,7 +10,17 @@ draft = false
 - [BLS Capacitor Kit](https://tokyooffroad.com/product/blscapacitor/) - allows kick-starting with a dead battery; generic KTM/Husqvarna/GasGas kit, check fitment
 
 ## Gearing
-- [Fantic Caballero 500 is the same engine (Zongshen 450s) with wider gear ratio, will fit in the Kove 450 Rally engine so that the gears give more top end power](https://www.systembike.it/product/cambio-fantic-caballero-500-2018-2021-gear-box-2/)
+
+The Kove shares its NC450 bottom end with the Fantic Caballero 500. The 2018–2021 Caballero gearbox has taller 5th and 6th gears:
+
+| Gear | Kove 450 | Caballero 500 (2018–21) |
+| ---- | -------- | ------------------------ |
+| 5th  | 1.000    | 0.920                    |
+| 6th  | 0.846    | 0.778                    |
+
+Gears 1–4 are identical. The taller top gears give a wider spread and more top end. The 2024+ Caballero ratios match the Kove.
+
+Forum reports suggest the Caballero 5th/6th gears can be swapped in, though no confirmed install write-up has been found. Used 2018–2021 gearboxes come up occasionally (e.g. [System Bike, Italy](https://www.systembike.it/product/cambio-fantic-caballero-500-2018-2021-gear-box-2/)).
 
 ## Electrical
 
