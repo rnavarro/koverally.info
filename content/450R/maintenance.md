@@ -22,6 +22,19 @@ The Kove 450 Rally, originally built for racing and subsequentially replaced wit
 The first three oil changes should be replaced very quickly during the break in period as follows: 500km or 310mi for the first oil change, 1500km or 1000mi for the second oil change, and 3200km or 2000mi for the final break in oil change service.
 According to rider reports, longer oil change intervals can replace the factory race intervals at: 5000km or 3000mi
 
+## Maintenance Torque Specs
+
+Below are some commonly needed maintenance torque specs for the Kove 450 Rally
+
+  |Item|                                  |  NM   |  TQ|
+  | Front sprocket	                      |  88	  |  65|
+  | Front wheel axle nut	                |  88	  |  65|
+  | Front wheel brake caliper bolts	      |  32	  |  21|
+  | Rear wheel axle nut	                  |  128	|  94|
+  | Muffler connection bolts	            |  22	  |  16|
+  | Fuel tank connecting bolts — Front	  |  22	  |  16|
+  | Rear fuel tank mounting bolts	        |  30	  |  22|
+
 ## Break In Procedure
 
 | 1st oil change - 500km or 310mi   |
@@ -115,24 +128,3 @@ To adjust the chain slack on the 450 Rally, follow the steps below. As with meas
  - When you’re done, tighten the axle to 128 Nm / 94 lb-ft (this is mentioned in the maintenance torque section of the manual
  - Re-check the chain slack again to make sure it’s still within spec.
  (https://maintenanceschedule.com/wp-content/uploads/2023/12/Kove-450-Rally-chain-maintenance-screenshot-1024x259.jpg.webp)
-
-
-## Maintenance Torque Specs
-
-Below are some commonly needed maintenance torque specs for the Kove 450 Rally
-
-  |Item|                                  |  NM   |  TQ|
-  | Front sprocket	                      |  88	  |  65|
-  | Front wheel axle nut	                |  88	  |  65|
-  | Front wheel brake caliper bolts	      |  32	  |  21|
-  | Rear wheel axle nut	                  |  128	|  94|
-  | Muffler connection bolts	            |  22	  |  16|
-  | Fuel tank connecting bolts — Front	  |  22	  |  16|
-  | Rear fuel tank mounting bolts	        |  30	  |  22|
-
-
-
-
-
-
-
