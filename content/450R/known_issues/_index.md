@@ -24,4 +24,7 @@ draft = false
 - 2024 and earlier models have no sight glass to check oil level
   - [How to check your oil level](/450R/mods/engine.md#oil)
 - Neck bearings failing after less than 2500km
-  - Numerous people giving feedback that neck bearings have failed. If you are planning on doing long trips / racing you should replace them with Japanese bearings. 
+  - Numerous people giving feedback that neck bearings have failed. If you are planning on doing long trips / racing you should replace them with Japanese bearings.
+- Starter is known for the magnets to come loose and render the bike inoperable.
+  - Recommended to replace with the stronger [reinforced starter motor](https://unclewang.net/products/450rally-starting-motor-assy-strengthen) (magnets pre-glued)
+- Sprag / starter clutch bearing can fail on early-batch bikes, causing a no-start even with a good battery. Kove USA supplies an updated bearing and gear. See [this example and fix](https://youtu.be/5VL519rnTco).

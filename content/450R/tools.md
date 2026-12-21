@@ -29,3 +29,4 @@ draft = false
 - 14mm Socket - Engine Mount Bolts, (Pro) Tower Nuts
 - 6.2mm Wrench - Front wheel Spokes
 - 7.1mm Wrench - Rear wheel Spokes
+  - A KTM spoke wrench will work in a pinch on factory rims: 6.8mm is a tight fit on the rear, 6.5mm is a loose fit on the front.
