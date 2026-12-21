@@ -12,9 +12,9 @@ Final drive is via a six-speed box and chain.
 
 # Official Manuals Can Be Found Here
 
-[Kove 450 Rally Street Model Official Manual](https://static1.squarespace.com/static/645001d75ffea600703d8d92/t/645a797c85bb91286181e556/1683650985830/450-RALLY-OWNERS-MANUAL.pdf)
-[Kove 450 Rally Pro Model](https://static1.squarespace.com/static/645001d75ffea600703d8d92/t/67cf65133824130b51970d15/1741645086879/450Rally+PRO+RACE+Manual2023.6.27.pdf)
-[Kove 450 Rally Workshop Manual](https://static1.squarespace.com/static/645001d75ffea600703d8d92/t/6849d1f534ac9f06775682e5/1749668377644/kove_450_workshop_manual.pdf)
+[Kove 450 Rally Street Model Official Manual](/manuals/450-rally-owners-manual.pdf)
+[Kove 450 Rally Pro Model](/manuals/450-rally-pro-race-owners-manual.pdf)
+[Kove 450 Rally Workshop Manual](/manuals/450-rally-workshop-manual.pdf)
 
 
 
