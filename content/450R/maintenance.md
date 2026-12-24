@@ -117,6 +117,37 @@ Tubeless wheels are available from [Bart Factory Italy](https://www.bartfactory.
 
 Adjust tire pressure according to actual usage.
 
+## Wheel Bushing Spacers
+
+The stock wheel bushing spacers are known to wear quickly and are a maintenance wear item. Stainless steel replacements negate the wear and should last the lifetime of the motorcycle.
+
+Made in Poland by [3D Moto](https://www.3dmoto.pl/):
+
+- [Front Wheel Bushing Spacer set of two](https://www.3dmoto.pl/product/stainless-steel-spacer-bush-front-wheel-set-kove-450-rally)
+- [Rear Wheel Bushing Spacer set of two](https://www.3dmoto.pl/product/stainless-steel-spacer-bush-rear-wheel-for-kove-450-rally)
+
+## Bearings and Brake Pads
+
+Bearings and brake pads are common wear items. Check them periodically, ideally at each oil change — inspect the bearings for smoothness, and both brakes and bearings for corrosion and wear.
+
+### Bearing Part Numbers
+
+| Location                | Part number | Qty |
+| ----------------------- | ----------- | --- |
+| Swingarm needle bearing | HMK2230     | 1   |
+| Rear hub bearing        | 6205RS      | 2   |
+| Front hub bearing       | 61904RS     | 2   |
+| Sprocket carrier bearing | 6006RS     | 2   |
+| Upper headstock bearing | 32005       | 1   |
+| Lower headstock bearing | 32006       | 1   |
+
+### Brake Pad Part Numbers
+
+| Position | Part number |
+| -------- | ----------- |
+| Front    | EBC FA185R  |
+| Rear     | EBC FA346R  |
+    
 ## Chain Maintenance
 
 The chain needs frequent attention, especially if riding in adverse conditions.
