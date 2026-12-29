@@ -42,4 +42,6 @@ See also [Phone Mounts](/450R/mods/phone_mounts.md) for other mounting options.
 - [DMD TPMS Sensor Kit](https://www.dmdnavigation.com/TPMS-Valve-Caps/) - Bluetooth valve-cap sensors; see [TPMS Options](/450R/mods/tpms.md)
 - [DMD Power Box](https://www.dmdnavigation.com/PowerBox/) - Bluetooth 6-channel switch box for accessories
 
-DMD devices are also available through [ADV-TIM](https://adv-tim.com/collections/navigation-devices).
+In the USA DMD devices are also available through the following resellers:
+- [ADV-TIM](https://adv-tim.com/collections/navigation-devices)
+- [Northwest Roadbooks](https://www.nwroadbooks.com/products)
